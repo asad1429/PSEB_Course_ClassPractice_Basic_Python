@@ -27,7 +27,8 @@ print(x, y, z, a, b, c, A, B, C)
 #2nd_place   my-name   class   _total   studentName   total marks
 #2nd_place   valid
 #my-name  invalid
-#class   _total invalid
+#class invalid
+#   _total invalid
 #studentName valid
 # total marks invalid
 
