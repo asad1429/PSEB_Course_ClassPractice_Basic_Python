@@ -142,4 +142,4 @@ price = 250
 qty = 3
 Total = price * qty
 
-print(f"Price: {price} Total for 3 items: {Total} (:.2f)")
+print(f"Price: {price} Total for 3 items: {Total}")
