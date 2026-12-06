@@ -102,4 +102,3 @@ scores = [45, 82, 67, 91, 73]
 for score in scores:
     if score < 91 and score > 73:
         print("Second highest score is:", score)
-         
