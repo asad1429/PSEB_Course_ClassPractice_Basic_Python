@@ -11,3 +11,4 @@ scores = (5, 8, 5, 9, 5, 7, 8)
 
 print(scores.count(5), end=" ")
 print(scores.count(8), end=" ")
+
